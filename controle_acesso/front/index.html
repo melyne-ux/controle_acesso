@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Acesso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Controle de Acesso</h1>
+    </header>
+
+    <main>
+        <section class="resumo">
+
+            <p>
+                Pessoas cadastradas:
+                <strong id="total-pessoas">0</strong>
+            </p>
+
+            <p>
+                Acessos registrados:
+                <strong id="total-acessos">0</strong>
+            </p>
+
+        </section>
+        <section class="formulario">
+
+            <h2>Registrar acesso</h2>
+
+            <form id="form-acesso">
+
+                <label for="nome">Nome:</label>
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    required
+                >
+
+                <label for="email">E-mail:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                >
+                <label for="telefone">Telefone:</label>
+                <input
+                    type="text"
+                    id="telefone"
+                    name="telefone"
+                    required
+                >
+                <label for="cpf">CPF:</label>
+                <input
+                    type="text"
+                    id="cpf"
+                    name="cpf"
+                    maxlength="11"
+                    required
+                >
+                <label for="data_nascimento">Data de nascimento:</label>
+                <input
+                    type="date"
+                    id="data_nascimento"
+                    name="data_nascimento"
+                    required
+                >
+                <label for="tipo_acesso">Tipo de acesso:</label>
+                <select
+                    id="tipo_acesso"
+                    name="tipo_acesso"
+                    required>
+                    <option value="">Selecione</option>
+                    <option value="Entrada">Entrada</option>
+                    <option value="Saida">Saída</option>
+                </select>
+                <button type="submit">
+                    Registrar acesso
+                </button>
+            </form>
+            <p id="mensagem"></p>
+        </section>
+        <section class="historico">
+            <h2>Histórico de acessos</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>CPF</th>
+                        <th>Data e hora</th>
+                        <th>Tipo</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lista-acessos">
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
